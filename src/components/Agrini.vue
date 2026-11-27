@@ -26,6 +26,18 @@
         </div>
       </div>
     </Transition>
+
+    <!-- Νέα ενότητα: To be or not to be -->
+    <div class="section-block">
+      <h2 class="section-title">To be or not to be</h2>
+      <div class="image-container">
+        <img
+          src="/notToBe/unnamed.png"
+          alt="To be or not to be"
+          class="pilatos-img"
+        />
+      </div>
+    </div>
   </div>
 </template>
 
@@ -69,6 +81,8 @@ onBeforeUnmount(() => {
   max-width: 800px;
   margin-left: auto;
   margin-right: auto;
+  padding: 20px;
+  border-radius: 12px;
 }
 
 /* 1. Μεγάλος Τίτλος */
@@ -94,6 +108,18 @@ onBeforeUnmount(() => {
   text-align: left;
 }
 
+.section-block {
+  margin-top: 28px;
+}
+
+.section-title {
+  font-family: 'GFS Jackson', serif !important;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #1a2a3a;
+  margin-bottom: 12px;
+}
+
 .image-container {
   margin: 15px 0;
 }
@@ -111,7 +137,7 @@ onBeforeUnmount(() => {
   font-size: 1.15rem;
   line-height: 1.7;
   color: #2c3e50;
-  margin-top: 15px;
+  margin-top: 20px;
 }
 
 .clickable-word {
